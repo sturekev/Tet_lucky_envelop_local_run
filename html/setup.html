@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preset Envelopes</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+    <div class="page">
+        <nav class="nav">
+            <div class="brand">Tet Envelope Flow</div>
+            <div class="nav-links">
+                <a class="btn ghost" href="../main.html">Home</a>
+                <a class="btn" href="order.html">Set order</a>
+                <a class="btn ghost" href="pick.html">Pick envelopes</a>
+            </div>
+        </nav>
+
+        <div class="card">
+            <p class="eyebrow">Step 1</p>
+            <h1>Preset envelope amounts</h1>
+            <p class="lead">Add the present name and set as many envelope amounts as you want.</p>
+            <div class="form-grid" id="amountGrid" style="margin-top: 18px;">
+                <div class="field" id="presentField" style="grid-column: 1 / -1;">
+                    <label for="presentName">Present name</label>
+                    <input id="presentName" type="text" placeholder="Example: Tet Lucky Envelope">
+                </div>
+            </div>
+            <div class="inline-actions">
+                <button class="btn ghost" id="addAmount">Add amount</button>
+                <button class="btn ghost" id="removeAmount">Remove last</button>
+                <button class="btn" id="saveSetup">Save preset</button>
+                <button class="btn ghost" id="goOrder">Save and set order</button>
+            </div>
+            <p class="helper" id="setupMessage"></p>
+        </div>
+    </div>
+
+    <script src="../js/setup.js"></script>
+</body>
+</html>

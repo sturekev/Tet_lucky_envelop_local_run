@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pick Order</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+    <div class="page">
+        <nav class="nav">
+            <div class="brand" id="presentLabel">Tet Envelope Flow</div>
+            <div class="nav-links">
+                <a class="btn ghost" href="../main.html">Home</a>
+                <a class="btn ghost" href="setup.html">Preset amounts</a>
+                <a class="btn" href="pick.html">Pick envelopes</a>
+            </div>
+        </nav>
+
+        <div class="card">
+            <p class="eyebrow">Step 2</p>
+            <h1>Set the picking order</h1>
+            <p class="lead">Paste the names in order, then adjust the list. First name picks first.</p>
+            <div class="field">
+                <label for="nameInput">Names (one per line)</label>
+                <textarea id="nameInput" placeholder="Example:
+Alex
+Bao
+Chi"></textarea>
+            </div>
+            <div class="inline-actions">
+                <button class="btn" id="loadNames">Load names</button>
+                <button class="btn ghost" id="saveOrder">Save order</button>
+            </div>
+            <ul class="list" id="orderList"></ul>
+            <div class="divider"></div>
+            <div class="inline-actions">
+                <button class="btn" id="startPicking">Start picking</button>
+                <button class="btn ghost" id="clearOrder">Clear all</button>
+            </div>
+            <p class="helper" id="orderMessage"></p>
+        </div>
+    </div>
+
+    <script src="../js/order.js"></script>
+</body>
+</html>

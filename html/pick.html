@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pick Envelopes</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+    <div class="page">
+        <nav class="nav">
+            <div class="brand" id="presentTitle">Tet Envelope Flow</div>
+            <div class="nav-links">
+                <a class="btn ghost" href="../main.html">Home</a>
+                <a class="btn ghost" href="setup.html">Preset amounts</a>
+                <a class="btn ghost" href="order.html">Set order</a>
+            </div>
+        </nav>
+
+        <div class="pick-layout">
+            <div class="card">
+                <p class="eyebrow">Step 3</p>
+                <h1>Pick an envelope</h1>
+                <p class="lead" id="turnLabel">Waiting for names and amounts.</p>
+                <div class="envelope-grid" id="envelopeGrid"></div>
+                <div class="inline-actions">
+                    <button class="btn ghost" id="resetRound">Reset round</button>
+                </div>
+                <p class="helper" id="pickMessage"></p>
+            </div>
+
+            <aside class="sidebar">
+                <div class="status" id="roundStatus">No turns yet</div>
+                <div id="sidebarList"></div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="../js/pick.js"></script>
+</body>
+</html>
